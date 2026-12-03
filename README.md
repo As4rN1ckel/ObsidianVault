@@ -4,13 +4,19 @@ A browser dungeon crawler: 10 floors, 10 rooms per floor. No build step or packa
 
 ## Run
 
+### Windows (easiest)
+
+Double-click **`run_game.bat`**. It finds Python, starts the local server in a separate window titled *Obsidian Vault - Server*, and opens the game in your default browser. Close that server window when you are done. (On first run, allow the local firewall prompt if shown; the server binds only to `127.0.0.1`.)
+
+### Manually
+
 From the repository root:
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open the server in a browser. HTTP serving is required because game definitions load from JSON; opening `index.html` directly as a file will not work.
+Then open `http://127.0.0.1:8000/index.html` in a browser. HTTP serving is required because game definitions load from JSON; opening `index.html` directly as a file will not work.
 
 ## Character and equipment
 
